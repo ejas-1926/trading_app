@@ -8,3 +8,11 @@ sealed class MarketState extends Equatable {
 }
 
 final class MarketInitial extends MarketState {}
+
+final class MarketData extends MarketState {
+  final Map<String, Stock> stocks;
+  const MarketData(this.stocks);
+
+  @override
+  List<Object> get props => [stocks];
+}

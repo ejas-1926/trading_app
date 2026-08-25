@@ -6,3 +6,7 @@ sealed class MarketEvent extends Equatable {
   @override
   List<Object> get props => [];
 }
+
+final class StartMarketFeed extends MarketEvent {
+  const StartMarketFeed();
+}
