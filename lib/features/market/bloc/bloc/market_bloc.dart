@@ -12,7 +12,7 @@ class MarketBloc extends Bloc<MarketEvent, MarketState> {
   MarketRepository _repsitory;
   late StreamSubscription<Stock> marketSubscription;
   MarketBloc(this._repsitory) : super(MarketInitial()) {
-    on<MarketEvent>((event, emit) {});
+    // on<MarketEvent>((event, emit) {});
     on<StartMarketFeed>(_onStartMarketFeed);
   }
 
